@@ -1,5 +1,39 @@
 [
   {
+    "pmid": "43119707",
+    "title": "Complete migration of a silicone foley catheter used as a replacement gastrostomy tube resulting in delayed small bowel obstruction.",
+    "abstract": "",
+    "journal": "BMJ case reports",
+    "journal_abbr": "BMJ Case Rep",
+    "authors": [
+      "Sumaira Khalid",
+      "Shahan Waheed",
+      "Shehryar Hussain",
+      "Aimen Ahsan"
+    ],
+    "doi": "10.1136/bcr-2026-274493",
+    "publication_date": "2026-12-01",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43119707/",
+    "doi_url": "https://doi.org/10.1136/bcr-2026-274493",
+    "search_categories": [
+      "閉塞・結晶・ストルバイト"
+    ],
+    "eligible": true,
+    "eligibility_reason": "タイトルで尿道カテーテルが主題／閉塞・結晶",
+    "relevance_score": 4,
+    "relevance_reasons": [
+      "留置尿道/尿路カテーテル",
+      "obstruction"
+    ],
+    "topic": "閉塞・結晶",
+    "final_score": 4,
+    "fetched_at": "2026-12-03T21:26:31.644447+00:00"
+  },
+  {
     "pmid": "43093430",
     "title": "A Bioactive Lycopene-Coated Catheter Novel Strategy Against Multidrug-Resistant Proteus mirabilis Catheter-Associated Urinary Tract Infections: Biofilm Disruption and rsbA-Mediated Mechanisms.",
     "abstract": "Background: Catheter-associated urinary tract infections (CAUTIs) caused by multidrug-resistant (MDR) Proteus mirabilis pose a formidable clinical challenge due to the pathogen's exceptional capacity to form crystalline biofilms and exhibit hyper-swarming motility on indwelling medical devices, especially urinary catheters. Natural bioactive compounds, notably the carotenoid lycopene, have emerged as promising therapeutic candidates owing to their versatile anti-virulence properties. Consequently, this study aimed to develop and evaluate a bioactive lycopene-coated catheter strategy as a novel pharmaceutical intervention to combat strong biofilm-forming (SBF) MDR P. mirabilis-driven CAUTIs. Methods: The antibacterial activity of lycopene was determined using well diffusion and broth microdilution assays. In vitro antibiofilm efficacy was assessed via microtiter plate and medical-grade silicone catheter models. In situ structural changes within the biofilms were analyzed using light microscopy and confocal laser scanning microscopy (CLSM). Anti-swarming activity was evaluated using a motility plate assay. Liquid Christensen's medium was conducted to evaluate the effect on urease activity. Furthermore, the transcriptional impact of lycopene on the rsbA gene-a master regulator of swarming and biofilm formation-was investigated using quantitative real-time PCR (qRT-PCR). Results: Antibacterial assays demonstrated that lycopene exhibited potent activity against SBF MDR P. mirabilis isolates (n = 8), with inhibition zone diameters ranging from 19 mm to 34 mm and minimum inhibitory concentrations (MICs) between 40 and 160 µg/mL. At sub-MICs levels, lycopene significantly suppressed urease activity by 51.8% to 91.5%, swarming motility by 31% to 89%, and biofilm formation by 60.5% to 94%. Microscopic evaluations corroborated these findings, revealing immature biofilm architectures. In the silicone catheter model, lycopene-coated catheter segments markedly attenuated bacterial colonization, achieving biofilm inhibition rates of 69% to 96%. CLSM analysis further confirmed a substantial reduction in biofilm thickness on the coated catheters (14 µm) compared to uncoated controls (50 µm). Mechanistically, qRT-PCR revealed that lycopene robustly downregulated the expression of the rsbA gene (relative expression: 0.1-fold to 0.57-fold). Conclusions: As a foundational proof-of-concept, this study is the first to report the therapeutic potential of a bioactive lycopene-coated catheter strategy in preventing MDR P. mirabilis-mediated CAUTIs. The likely protective efficacy is driven by a synergistic combination of antibacterial, urease inhibitory, antibiofilm, and anti-swarming activities, highlighting its capacity as a possible protective agent against CAUTIs.",
