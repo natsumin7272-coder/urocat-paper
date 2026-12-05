@@ -1,5 +1,45 @@
 [
   {
+    "pmid": "43135720",
+    "title": "Multiple Large Bladder Stones and Urinary Obstruction in a Long-Term Care Facility Patient.",
+    "abstract": "Bladder stones are much more common in low-income countries than in high-income countries. However, they can occur in any income strata. Common etiologies include obstruction of the bladder outlet, urinary stasis, or an inability to empty the bladder, as well as factors such as neurogenic bladder, urethral strictures, hypertrophy of the prostate, chronic use of Foley catheters, and recurrent urinary tract infection. In high-income countries, patients in long-term care facilities may be at higher risk. Giant bladder stones are defined as weighing more than 100 g and greater than 4 cm in their greatest dimension. Such stones are rare. Here, we present the case of a 63-year-old male resident of a long-term care facility who had four large bladder stones causing him so much discomfort that he elected to exit his care facility by jumping from a second-story window in mid-winter seeking relief. The bladder stones were excised by open cystolithotomy and had a combined weight of more than 160 g. Two stones had dimensions greater than 4 cm. The stones were 30% calcium oxalate monohydrate, 50% apatite (calcium phosphate), and 20% brushite (calcium hydrogen phosphate dihydrate).",
+    "journal": "Cureus",
+    "journal_abbr": "Cureus",
+    "authors": [
+      "Taylor Eisenman-Patel",
+      "Scott Durham",
+      "Raul Smego Barranco",
+      "Brent Altenhof",
+      "Jill Cherry-Bukowiec",
+      "John Rabets",
+      "Thomas J Papadimos"
+    ],
+    "doi": "10.7759/cureus.120650",
+    "publication_date": "2026-12-04",
+    "publication_types": [
+      "Case Reports",
+      "Journal Article"
+    ],
+    "mesh": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43135720/",
+    "doi_url": "https://doi.org/10.7759/cureus.120650",
+    "search_categories": [
+      "長期管理・閉塞予防",
+      "閉塞・結晶・ストルバイト"
+    ],
+    "eligible": true,
+    "eligibility_reason": "同一文で留置カテーテル×研究主題／閉塞・結晶",
+    "relevance_score": 4,
+    "relevance_reasons": [
+      "留置尿道/尿路カテーテル",
+      "obstruction",
+      "ヒト研究候補"
+    ],
+    "topic": "閉塞・結晶",
+    "final_score": 4,
+    "fetched_at": "2026-12-05T03:30:16.719174+00:00"
+  },
+  {
     "pmid": "43119707",
     "title": "Complete migration of a silicone foley catheter used as a replacement gastrostomy tube resulting in delayed small bowel obstruction.",
     "abstract": "",
@@ -31,7 +71,7 @@
     ],
     "topic": "閉塞・結晶",
     "final_score": 4,
-    "fetched_at": "2026-12-04T10:58:54.808368+00:00"
+    "fetched_at": "2026-12-05T03:30:16.719174+00:00"
   },
   {
     "pmid": "43093430",
