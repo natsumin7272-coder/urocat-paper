@@ -1,5 +1,52 @@
 [
   {
+    "pmid": "43190991",
+    "title": "Linking Liquid-Solid Friction to Biofilm and Salt Encrustation Resistance on Molecularly Capped Liquid-like SOCAL Surfaces.",
+    "abstract": "Catheter-associated urinary tract infections and mineral encrustation remain persistent clinical challenges, motivating the development of surfaces that resist bacterial and mineral accumulation. Recent studies have shown that uncapped slippery omniphobic covalently attached liquid-like (SOCAL) coatings reduce biofilm formation and that molecular capping markedly reduces kinetic liquid-solid friction. However, whether molecular capping enhances antibiofilm performance and whether SOCAL coatings resist both biofilm accumulation and mineral deposition under flow in physiologically relevant media, such as artificial urine, remain unclear. Here, we compared capped and uncapped SOCAL coatings with conventional poly(dimethylsiloxane) (PDMS) to assess droplet mobility, antibiofilm performance and mineral deposition in a model urinary environment. Biofilm accumulation was quantified using three-dimensional fluorescence imaging and image analysis, while mineral deposits were characterized using scanning electron microscopy and energy-dispersive X-ray spectroscopy. Capping produced modest changes in wettability but markedly increased droplet-sliding speed, consistent with reduced kinetic liquid-solid friction. Under static culture in tryptic soy broth and artificial urine medium (AUM), SOCAL coatings reduced initial attachment of Staphylococcus epidermidis and Pseudomonas aeruginosa by approximately 1 order of magnitude and long-term biofilm accumulation by more than 3 orders of magnitude relative to PDMS. Capping provided a modest additional antibiofilm benefit against S. epidermidis and a greater benefit against P. aeruginosa, indicating species-dependent responses to molecular modification. Dynamic-culture experiments in AUM, including with the strongly biomineralising species Proteus mirabilis, demonstrated sustained antibiofilm performance, with approximately three-order-of-magnitude reductions in biofilm formation relative to PDMS. SOCAL coatings also reduced surface mineral deposition, supporting their potential to limit encrustation. Together, these findings demonstrate that molecular capping increases droplet mobility and provides species-dependent antibiofilm benefits, while extending evidence for SOCAL performance to artificial urine under flow. Combined resistance to biofilm accumulation and mineral deposition supports further development of these coatings for urinary catheter applications.",
+    "journal": "Langmuir : the ACS journal of surfaces and colloids",
+    "journal_abbr": "Langmuir",
+    "authors": [
+      "Rui Han",
+      "Hernán Barrio-Zhang",
+      "Kinza Yaseen",
+      "Jack Dawson",
+      "Huidong Wei",
+      "Yufeng Zhu",
+      "Gary G Wells",
+      "Nicholas Jakubovics",
+      "Glen McHale",
+      "Jinju Chen"
+    ],
+    "doi": "10.1021/acs.langmuir.6c05034",
+    "publication_date": "2026-12-15",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43190991/",
+    "doi_url": "https://doi.org/10.1021/acs.langmuir.6c05034",
+    "search_categories": [
+      "Biofilm・微生物叢",
+      "新素材・コーティング",
+      "長期管理・閉塞予防",
+      "閉塞・結晶・ストルバイト"
+    ],
+    "eligible": true,
+    "eligibility_reason": "同一文で尿道カテーテル×材料/技術／閉塞・結晶",
+    "relevance_score": 5,
+    "relevance_reasons": [
+      "尿道/尿路カテーテル技術",
+      "encrustation",
+      "proteus mirabilis",
+      "biofilm",
+      "coating",
+      "antibiofilm"
+    ],
+    "topic": "閉塞・結晶",
+    "final_score": 5,
+    "fetched_at": "2026-12-17T02:10:48.579277+00:00"
+  },
+  {
     "pmid": "43135720",
     "title": "Multiple Large Bladder Stones and Urinary Obstruction in a Long-Term Care Facility Patient.",
     "abstract": "Bladder stones are much more common in low-income countries than in high-income countries. However, they can occur in any income strata. Common etiologies include obstruction of the bladder outlet, urinary stasis, or an inability to empty the bladder, as well as factors such as neurogenic bladder, urethral strictures, hypertrophy of the prostate, chronic use of Foley catheters, and recurrent urinary tract infection. In high-income countries, patients in long-term care facilities may be at higher risk. Giant bladder stones are defined as weighing more than 100 g and greater than 4 cm in their greatest dimension. Such stones are rare. Here, we present the case of a 63-year-old male resident of a long-term care facility who had four large bladder stones causing him so much discomfort that he elected to exit his care facility by jumping from a second-story window in mid-winter seeking relief. The bladder stones were excised by open cystolithotomy and had a combined weight of more than 160 g. Two stones had dimensions greater than 4 cm. The stones were 30% calcium oxalate monohydrate, 50% apatite (calcium phosphate), and 20% brushite (calcium hydrogen phosphate dihydrate).",
