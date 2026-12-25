@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T02:21:34.463261+00:00",
+  "updated_at": "2026-12-25T02:20:59.862425+00:00",
   "lookback_days": 3,
-  "papers_total": 23,
-  "new_today": 0,
-  "high_relevance_new": 0,
+  "papers_total": 25,
+  "new_today": 2,
+  "high_relevance_new": 2,
   "excluded_this_run": 1
 }

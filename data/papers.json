@@ -1,5 +1,107 @@
 [
   {
+    "pmid": "43237460",
+    "title": "Multi-omics identifies intracellular ATP as a candidate driver of biofilm formation in long-term catheterized patients.",
+    "abstract": "UNLABELLED: Biofilm formation on urinary catheters promotes persistent bacterial colonization and catheter-associated urinary tract infections, yet its drivers remain poorly defined. We integrated shotgun metagenomics, proteomics, and phenotypic assays across 38 indwelling urinary catheters from chronically catheterized patients. Catheters were stratified into high-, moderate-, and low-biofilm groups by crystal violet quantification. Metagenomics identified Serratia, Brevundimonas, and Pseudomonas species enriched in high-biofilm formers and showed enrichment of F-type H+-transporting ATPase and ATP-dependent stress response genes. Proteomics identified 10,591 protein groups (79.7% microbial and 20.3% human) and revealed a shift toward a higher microbial-to-human protein ratio in high-biofilm catheters, with cross-genus upregulation of ATP synthase, molecular chaperones, and transcription/translation machinery. Host proteins identified in the catheter biofilm were enriched for epithelial damage markers, with a reduction in immune defenses, keratinization, and barrier proteins. Intracellular ATP was the strongest predictor of biofilm-forming capacity (R2 = 0.76, P < 0.001), while colony-forming units, total protein, and turbidity did not fully discriminate biofilm groups. To test whether proton-driven ATP generation promotes biofilm formation, we cultured Enterococcus faecalis ATCC 29212 under acidic conditions mimicking proton accumulation at the catheter surface, which increased both per-cell intracellular ATP and biofilm production. Additionally, because negative surface charge can concentrate protons at the catheter-cell interface, E. faecalis and Escherichia coli K-12 cultured on negatively charged surfaces compared to charge-neutral surfaces similarly showed higher per-cell ATP and biofilm. Together, these findings characterize catheter biofilm microbiomes and identify ATP synthesis as a candidate therapeutic target for catheter biofilm reduction.\nIMPORTANCE: Urinary catheters are among the most common medical devices, yet the microbial communities and drivers of catheter biofilm remain poorly characterized. We profiled 38 urinary catheter biofilms from chronically catheterized patients using shotgun metagenomics, proteomics, and microbiological assays, identifying species and metabolic pathways enriched in high-biofilm-forming communities. Across both omics datasets, ATP-dependent energy metabolism emerged as a defining feature of high-biofilm formers, and intracellular ATP, not bacterial counts or turbidity, was the strongest predictor of biofilm formation. In vitro, acidic conditions in Enterococcus faecalis and negatively charged surfaces in both E. faecalis and Escherichia coli significantly increased intracellular ATP and biofilm, linking proton availability and surface charge to the biofilm phenotype. Together, these data nominate intracellular ATP as a candidate driver of catheter biofilm formation and suggest that targeting bacterial ATP synthesis or modifying catheter surface charge could reduce biofilm burden.",
+    "journal": "Microbiology spectrum",
+    "journal_abbr": "Microbiol Spectr",
+    "authors": [
+      "Alexandra L Polasko",
+      "Heekuk Park",
+      "Fernando Garcia-Marques",
+      "Yasmin Abdellatiff",
+      "Avanti Ramraj",
+      "Alexander E Jeon",
+      "Dwayne Seeram",
+      "Abel Bermudez",
+      "Kathleen Mach",
+      "Hongjuan Zhao",
+      "Sharon Pitteri",
+      "Joseph C Liao",
+      "Anne-Catrin Uhlemann",
+      "James D Brooks"
+    ],
+    "doi": "10.1128/spectrum.02706-26",
+    "publication_date": "2026-12-24",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237460/",
+    "doi_url": "https://doi.org/10.1128/spectrum.02706-26",
+    "search_categories": [
+      "Biofilm・微生物叢"
+    ],
+    "eligible": true,
+    "eligibility_reason": "同一文で留置カテーテル×研究主題／biofilm・微生物",
+    "relevance_score": 5,
+    "relevance_reasons": [
+      "留置尿道/尿路カテーテル",
+      "crystal",
+      "biofilm",
+      "microbiome",
+      "metagenom",
+      "colonization",
+      "ヒト研究候補"
+    ],
+    "topic": "Biofilm・微生物叢",
+    "final_score": 5,
+    "fetched_at": "2026-12-25T02:20:59.862425+00:00"
+  },
+  {
+    "pmid": "43235650",
+    "title": "[Antibacterial activity of the antimalarial drug INE963 against Staphylococcus epidermidis].",
+    "abstract": "Objective: To investigate the antibacterial activity of the antimalarial drug INE963 against Staphylococcus epidermidis(S. epidermidis). Methods: This was an experimental study of the antibacterial and anti-biofilm effects against S. epidermidis. The S. epidermidis standard strain RP62A and clinical strains were isolated from ocular secretion samples of ophthalmology outpatients at the First Hospital of Changsha between January 2022 and January 2024. Broth microdilution assays were used to assess the susceptibility of S. epidermidis to INE963 and the risk of resistance induction. Time-growth curve was used to evaluate the time-and concentration-dependent antibacterial activity Crystal violet and XTT staining were used to determine biofilm formation inhibition and mature biofilm eradication. Titanium disc and urinary catheter biofilm models were established in vitro to evaluate the capacity of INE963 to eradicate mature biofilms on medical material surfaces, and a mouse skin abscess model was used to assess its in vivo antibacterial activity. Results: The minimum inhibitory concentration (MIC) of INE963 against the standard S. epidermidis strain RP62A was 1 μg/ml, and the MICs against clinical S. epidermidis strains ranged from 0.5 to 1 μg/ml. Time-growth curves showed that INE963 at concentrations of ≥1 μg/ml significantly inhibited bacterial proliferation. After continuous exposure to sub-MIC INE963 for 14 days, no resistant S. epidermidis mutants were detected. In vitro biofilm experiments showed that INE963 at 1/4×MIC significantly inhibited biofilm formation, reducing the biofilm biomass A570 nm from 3.75±0.02 to 1.20±0.22, F(7, 16)=97.03, P<0.01; INE963 at 32×MIC effectively eradicated mature biofilms, with the A570 nm decreasing from 3.61±0.03 to 2.04±0.71, F(6, 14)=25.02, P<0.01. The titanium disc biofilm model showed that INE963 at 8×MIC effectively eradicated mature biofilms on the titanium surface, reducing the biofilm biomass A570 nm from 2.92±0.09 to 0.93±0.20, F(7, 16)=121.90, P<0.01. The urinary catheter biofilm model showed that INE963 at 64×MIC reduced the bacterial load within the biofilm from (7.32±0.05) lg CFU/ml to (4.86±0.21) lg CFU/ml, F(4, 10)=138.90, P<0.01. The mouse skin abscess model showed that INE963 at 15 mg/kg reduced the viable bacterial count in abscesses from (6.35±0.46) lg (CFU/abscess) to (2.45±0.07) lg (CFU/abscess), F(2, 15)=274.10, P<0.01. Conclusion: The antimalarial drug INE963 may exhibit significant in vitro and in vivo antibacterial activity against S. epidermidis, particularly in effectively inhibiting and eradicating the biofilms formed by the bacterium, and shows a low propensity for resistance induction.",
+    "journal": "Zhonghua yu fang yi xue za zhi [Chinese journal of preventive medicine]",
+    "journal_abbr": "Zhonghua Yu Fang Yi Xue Za Zhi",
+    "authors": [
+      "Y L Hong",
+      "L H Lu",
+      "Y Q Liu",
+      "M N Li",
+      "Y P Sun",
+      "M Q Liu",
+      "J X Li",
+      "L H Li",
+      "Y Wu"
+    ],
+    "doi": "10.3760/cma.j.cn112150-20251226-01227",
+    "publication_date": "2026-12-24",
+    "publication_types": [
+      "English Abstract",
+      "Journal Article"
+    ],
+    "mesh": [
+      "Staphylococcus epidermidis",
+      "Biofilms",
+      "Animals",
+      "Anti-Bacterial Agents",
+      "Mice",
+      "Microbial Sensitivity Tests",
+      "Antimalarials",
+      "Humans",
+      "Aminopyridines",
+      "Thiadiazoles"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43235650/",
+    "doi_url": "https://doi.org/10.3760/cma.j.cn112150-20251226-01227",
+    "search_categories": [
+      "新素材・コーティング"
+    ],
+    "eligible": true,
+    "eligibility_reason": "同一文で尿道カテーテル×抗菌材料／材料・技術",
+    "relevance_score": 4,
+    "relevance_reasons": [
+      "尿道/尿路カテーテル技術",
+      "crystal",
+      "biofilm",
+      "anti-biofilm"
+    ],
+    "topic": "Biofilm・微生物叢",
+    "final_score": 4,
+    "fetched_at": "2026-12-25T02:20:59.862425+00:00"
+  },
+  {
     "pmid": "43190991",
     "title": "Linking Liquid-Solid Friction to Biofilm and Salt Encrustation Resistance on Molecularly Capped Liquid-like SOCAL Surfaces.",
     "abstract": "Catheter-associated urinary tract infections and mineral encrustation remain persistent clinical challenges, motivating the development of surfaces that resist bacterial and mineral accumulation. Recent studies have shown that uncapped slippery omniphobic covalently attached liquid-like (SOCAL) coatings reduce biofilm formation and that molecular capping markedly reduces kinetic liquid-solid friction. However, whether molecular capping enhances antibiofilm performance and whether SOCAL coatings resist both biofilm accumulation and mineral deposition under flow in physiologically relevant media, such as artificial urine, remain unclear. Here, we compared capped and uncapped SOCAL coatings with conventional poly(dimethylsiloxane) (PDMS) to assess droplet mobility, antibiofilm performance and mineral deposition in a model urinary environment. Biofilm accumulation was quantified using three-dimensional fluorescence imaging and image analysis, while mineral deposits were characterized using scanning electron microscopy and energy-dispersive X-ray spectroscopy. Capping produced modest changes in wettability but markedly increased droplet-sliding speed, consistent with reduced kinetic liquid-solid friction. Under static culture in tryptic soy broth and artificial urine medium (AUM), SOCAL coatings reduced initial attachment of Staphylococcus epidermidis and Pseudomonas aeruginosa by approximately 1 order of magnitude and long-term biofilm accumulation by more than 3 orders of magnitude relative to PDMS. Capping provided a modest additional antibiofilm benefit against S. epidermidis and a greater benefit against P. aeruginosa, indicating species-dependent responses to molecular modification. Dynamic-culture experiments in AUM, including with the strongly biomineralising species Proteus mirabilis, demonstrated sustained antibiofilm performance, with approximately three-order-of-magnitude reductions in biofilm formation relative to PDMS. SOCAL coatings also reduced surface mineral deposition, supporting their potential to limit encrustation. Together, these findings demonstrate that molecular capping increases droplet mobility and provides species-dependent antibiofilm benefits, while extending evidence for SOCAL performance to artificial urine under flow. Combined resistance to biofilm accumulation and mineral deposition supports further development of these coatings for urinary catheter applications.",
