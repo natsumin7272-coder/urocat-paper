@@ -1,5 +1,46 @@
 [
   {
+    "pmid": "43259191",
+    "title": "Biofilm Associated Complications in Hospital Setting: A Review.",
+    "abstract": "Biofilm is the structured communities of microorganisms embedded within a self-produced extra-cellular polymeric matrix that adheres to both living tissues and medical devices. In hospital settings, biofilm formation is a major contributor to healthcare-associated infections (HAIs), particularly those involving indwelling medical devices such as urinary catheters, central venous catheters, prosthetic joints, heart valves and endotracheal tubes. Microorganisms within biofilms exhibit enhanced resistance to antimicrobial agents and host immune defenses, making infections persistent, difficult to diagnose and challenging to eradicate. Common biofilm-forming pathogens include Staphylococcus aureus, Staphylococcus epidermidis, Pseudomonas aeruginosa, Escherichia coli, Klebsiellapneumoniae and Candida species. Biofilm-associated infections are linked to prolonged hospital stays, increased healthcare costs, higher morbidity and mortality and the frequent need for device removal or surgical intervention. Effective prevention and management require strict infection prevention measures, adherence to aseptic techniques, early detection, appropriate antimicrobial stewardship, routine surveillance and the development of novel anti-biofilm strategies, including antimicrobial-coated medical devices and biofilm-disrupting agents. Advancing research on biofilm biology and innovative therapeutic approaches is essential to reducing the burden of biofilm-associated complications and improving patient outcomes in healthcare environments.",
+    "journal": "Mymensingh medical journal : MMJ",
+    "journal_abbr": "Mymensingh Med J",
+    "authors": [
+      "R Chakrabarty",
+      "S Rudra",
+      "P Chakrabarty"
+    ],
+    "doi": "",
+    "publication_date": "2026-12-31",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "mesh": [
+      "Biofilms",
+      "Humans",
+      "Cross Infection"
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43259191/",
+    "doi_url": "",
+    "search_categories": [
+      "新素材・コーティング"
+    ],
+    "eligible": true,
+    "eligibility_reason": "同一文で留置カテーテル×研究主題／材料・技術",
+    "relevance_score": 3,
+    "relevance_reasons": [
+      "留置尿道/尿路カテーテル",
+      "biofilm",
+      "anti-biofilm",
+      "除外傾向:central venous",
+      "ヒト研究候補"
+    ],
+    "topic": "Biofilm・微生物叢",
+    "final_score": 3,
+    "fetched_at": "2027-01-01T02:35:03.754295+00:00"
+  },
+  {
     "pmid": "43237460",
     "title": "Multi-omics identifies intracellular ATP as a candidate driver of biofilm formation in long-term catheterized patients.",
     "abstract": "UNLABELLED: Biofilm formation on urinary catheters promotes persistent bacterial colonization and catheter-associated urinary tract infections, yet its drivers remain poorly defined. We integrated shotgun metagenomics, proteomics, and phenotypic assays across 38 indwelling urinary catheters from chronically catheterized patients. Catheters were stratified into high-, moderate-, and low-biofilm groups by crystal violet quantification. Metagenomics identified Serratia, Brevundimonas, and Pseudomonas species enriched in high-biofilm formers and showed enrichment of F-type H+-transporting ATPase and ATP-dependent stress response genes. Proteomics identified 10,591 protein groups (79.7% microbial and 20.3% human) and revealed a shift toward a higher microbial-to-human protein ratio in high-biofilm catheters, with cross-genus upregulation of ATP synthase, molecular chaperones, and transcription/translation machinery. Host proteins identified in the catheter biofilm were enriched for epithelial damage markers, with a reduction in immune defenses, keratinization, and barrier proteins. Intracellular ATP was the strongest predictor of biofilm-forming capacity (R2 = 0.76, P < 0.001), while colony-forming units, total protein, and turbidity did not fully discriminate biofilm groups. To test whether proton-driven ATP generation promotes biofilm formation, we cultured Enterococcus faecalis ATCC 29212 under acidic conditions mimicking proton accumulation at the catheter surface, which increased both per-cell intracellular ATP and biofilm production. Additionally, because negative surface charge can concentrate protons at the catheter-cell interface, E. faecalis and Escherichia coli K-12 cultured on negatively charged surfaces compared to charge-neutral surfaces similarly showed higher per-cell ATP and biofilm. Together, these findings characterize catheter biofilm microbiomes and identify ATP synthesis as a candidate therapeutic target for catheter biofilm reduction.\nIMPORTANCE: Urinary catheters are among the most common medical devices, yet the microbial communities and drivers of catheter biofilm remain poorly characterized. We profiled 38 urinary catheter biofilms from chronically catheterized patients using shotgun metagenomics, proteomics, and microbiological assays, identifying species and metabolic pathways enriched in high-biofilm-forming communities. Across both omics datasets, ATP-dependent energy metabolism emerged as a defining feature of high-biofilm formers, and intracellular ATP, not bacterial counts or turbidity, was the strongest predictor of biofilm formation. In vitro, acidic conditions in Enterococcus faecalis and negatively charged surfaces in both E. faecalis and Escherichia coli significantly increased intracellular ATP and biofilm, linking proton availability and surface charge to the biofilm phenotype. Together, these data nominate intracellular ATP as a candidate driver of catheter biofilm formation and suggest that targeting bacterial ATP synthesis or modifying catheter surface charge could reduce biofilm burden.",
